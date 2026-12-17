@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Evaa.css">
+    <title>AUTOEVALUACIÓN</title>
+</head>
+<body>
+    <center>
+    <div class="container">
+        <img src="img.2.jpg" alt="" width="700px"><br><br>
+        <br>
+            <!-- Título del formulario -->
+            <h2>AUTOEVALUACIÓN UTO</h2><br>
+            <img src="uto.jpeg" alt="Logo UTO" >
+
+            <!-- aqui coloque el logo de la escuela y el alt nos sirve cuando ocurre un error y no aparece la imagen y poner lo que se puso en ALT -->
+        <form action="vali_evaa.php" method="post"> 
+            <!-- esta clase nos ayuda agrupar el formulario y tambien como que los separa los cambios del formulario y con el div  -->
+            <div class="form-group">
+              <!--el input nos sirve para es para crear campos interartivos, luego el tipo va hacer tipo texto y el name es como un indetificador como el nombre de usuario cuando envia los datos del formulario -->
+                <input type="text" name="nombre" placeholder="Ingresa tu nombre" required id="sele">
+            </div>
+
+            <div class="form-group">
+                <input type="text" name="matricula" placeholder="Matrícula" required id="sele">
+            </div>
+            
+            <div class="form-group">
+                <label for="programa_educativo_id"></label><br>
+                <i class="fas fa-pencil-alt"></i>
+                <select id="programa_educativo_id" name="programa_educativo_id" required>
+                    <option value="">Selecciona tu programa educativo</option>
+                <option value="1">TSU Sistemas Automotriz</option>
+                    <option value="2">TSU Tecnología de la Informacio Área Desarollo de Software</option>
+                    <option value="3">TSU Procesos Alimentarios</option>
+                    <option value="4">TSU Desarrollo de Negocios Área Mercadotenia</option>
+                    <option value="5">TSU Agricultura Sustentable y Protegida</option>
+                    <option value="6">TSU Logística,Área Cadena de Suministros</option>
+                    <option value="7">TSU Operaciones Comerciales Internacionales
+                        ,Área Clasificación Aranceleria y Despacho Aduadero
+                    </option>
+                    <option value="8">TSU Mantenimiento,Área industrial</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="id_maestro"></label>
+                <select name="id_maestro" id="id_maestro">
+                    <option value="">Selecciona tu maestro</option>
+                    <option value="1">Janet Miguel Martínez</option>
+                    <option value="2">Fernando Vega Guzmán</option>
+                    <option value="3">Christian Nava Hernández</option>
+                    <option value="4">Anallely Bautista Luna</option>
+                </select>
+            </div>
+
+            
+            <div class="form-group">
+                <label for="id_materia"></label>
+                <select name="id_materia" id="id_materia" required>
+                    <option value="">Seleccione una materia</option>
+                    <option value="1">Álgebra</option>
+                    <option value="2">Base de datos</option>
+                    <option value="3">Inglés</option>
+                    <option value="4">Aplicaciones web</option>
+                </select>
+            </div>
+
+            <br>
+            <h2>Instrucciones</h2><br>
+            <p>La presente AUTOEVALUACIÓN tiene un valor total de 40 puntos y su fin es calificar tu grado de participación y compromiso.</p>
+            <br>
+
+            <!-- Grupo de campos del formulario -->
+            <div class="form-group">
+
+                <label for="acuerdos">Mi actuar fue honesto:</label>
+                <select name="acuerdos"required><!--Esto indica que tiene que seleccionar una opcion y si no la pone no se puede envuar-->
+                    <option value="">Selecciona una opción</option>
+                    <option value="10">Siempre (10)</option>
+                    <option value="9">La mayoría de las veces (9)</option>
+                    <option value="8">Con alguna dificultad (8)</option>
+                    <option value="7">Con dificultad (7)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+
+                <label for="comunicacion">Mi comunicación fue veraz:</label>
+                <select name="comunicacion"required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="10">Siempre (10)</option>
+                    <option value="9">La mayoría de las veces (9)</option>
+                    <option value="8">Con alguna dificultad (8)</option>
+                    <option value="7">Con dificultad (7)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+
+                <label for="respeto">Fui respetuoso y leal con todos los miembros del equipo:</label>
+                <select name="respeto" required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="10">Siempre (10)</option>
+                    <option value="9">La mayoría de las veces (9)</option>
+                    <option value="8">Con alguna dificultad (8)</option>
+                    <option value="7">Con dificultad (7)</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+
+                <label for="trabajo">He trabajado tanto como los demás:</label>
+                <select name="trabajo"  required>
+                    <option value="">Selecciona una opción</option>
+                    <option value="10">Siempre (10)</option>
+                    <option value="9">La mayoría de las veces (9)</option>
+                    <option value="8">Con alguna dificultad (8)</option>
+                    <option value="7">Con dificultad (7)</option>
+                </select>
+            </div>
+
+            <!-- Botón de envío del formulario -->
+            <br>
+            <button type="submit" class="btn">Enviar</button><br><br>
+          <!--<a href="Coevaluacion.html" class="boton">Coevaluacion</a>--->
+        </center>
+        
+    </form>
+</div>
+</body>
+</html>

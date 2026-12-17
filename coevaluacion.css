@@ -1,0 +1,103 @@
+body{
+    background-color:  #f0f0f0;
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    max-width: 900px;/*ancho máximo del contenedor a 800 píxeles*/
+    margin: 20px auto;/*margen superior e inferior de 20 píxeles,
+     y centra el contenedor horizontalmente.*/
+    padding: 20px;/*pone un espacio de 20 píxeles alrededor del contenido.*/
+    background-color: #ffffff;
+}
+
+
+table {
+    width: 100%;/*ocupe todo el ancho disponible de su contenedor.*/
+    
+    margin-top: 20px;/*Añade un margen superior de 20 píxeles para separar la tabla*/
+}
+
+th, td {
+    padding: 8px;/*Añade un espacio interno de 8 píxeles a cada celda en la tabla*/
+    text-align: left;/*Alinea el texto en las celdas a la izquierda.*/
+}
+
+table th {
+    background-color: #dedddd;/*color para las cabezeras de la tabla*/
+
+}
+
+h2 {
+    background-color: #006671;
+    color: #fff;
+    padding: 10px 20px;/*Añade un relleno de 10 píxeles en la parte superior 
+    e inferior y 20 píxeles a los lados del encabezado*/
+}
+table tr:hover {
+    background-color: #e0e0e0;/*cambia de color cuando el usuario pasa el cursos sobre ella*/
+}
+
+
+/*estilos para boton*/
+
+.btn {
+    background-color:  #ffffff; /* Color de fondo del botón */
+    /*color: #fff; /* Color del texto del botón */
+    border: none; /* Sin borde */
+    padding: 10px 10px; /* Espaciado interno */
+    border-radius: 6px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+    font-size: 12px; /* Tamaño de fuente */ 
+    transition: background-color 0.3s; /* Transición suave para el fondo */
+    width: 100%;
+    border: 0;
+    transition: all .5s ease; /* Aplica una transición suave de 0.5 segundos*/
+} 
+/*estilos del boton*/
+
+button:hover{
+    width: 100%;
+    letter-spacing: 3px; /* Aumenta el espacio entre letras cuando está sobre el botón*/
+    background-color: #006975; /* Cambia el color de fondo del botón al pasar el cursor */
+    color: #ffffff; /* Cambia el color del texto cuando se pasa el cursor */
+    box-shadow: #006975 0px 7px 29px 0px; /* Aplica una sombra de caja en el botón con un color azul oscuro y un desenfoque */
+}
+
+/* Estilos aplicados cuando el botón está en estado activo (presionado) */
+button:active {
+    width: 100%;
+    letter-spacing: 3px; /* Mantiene el espacio entre letras*/
+    background-color: #006975; /* Mantiene el color de fondo del botón*/
+    color: #fff; /* Cambia el color del texto a blanco */
+    box-shadow: #006975 0px 0px 0px 0px; /* Elimina la sombra de caja */
+    transform: translateY(10px); /* Desplaza el botón hacia abajo (10px) para dar un efecto de presionado */
+    transition: 100ms; /* transición rápida de 100 milisegundos a los cambios de propiedades */
+    /*tramision es cuando se animan las propiedades el color , letra,tamaño , ease funcion hace que inicie lento se acelere y 
+    al final se desacelere*/
+}
+
+/*estilos para mi select o menu de nav*/
+select {
+    padding: 10px;
+    width: 90%;
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #fff;
+    appearance: none;
+    box-shadow: 0 0px 10px rgb(0, 0, 0 ,.3);
+    transition: 3s ease;
+    font-size: 12px;
+  }
+  
+  /* Hover */
+  select:hover {
+    border-color: #999;
+  }
+
+  select::-ms-expand {
+    display: none;
+  }
+  

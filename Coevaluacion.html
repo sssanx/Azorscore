@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="coe.css">
+    <title>Coevaluación UTO</title>
+</head>
+<body>
+    <center>
+        <div class="container">
+            <div class="header">
+                <h2>Coevaluación UTO</h2> 
+                <img src="img/uto.jpeg" alt="Logo UTO">
+            </div>
+            <form action="procesar_coe.php" method="post">
+                <div class="form-group">
+                    <input type="text" name="nombre" placeholder="Ingresa tu nombre" required class="nombre">
+                </div><br>
+
+                <div class="form-group">
+                    <select id="programa_educativo_id" name="programa_educativo_id" required>
+                        <option value="">Selecciona tu programa educativo:</option>
+                    <option value="1">TSU Sistemas Automotriz</option>
+                        <option value="2">TSU Tecnología de la Informacio Área Desarollo de Software</option>
+                        <option value="3">TSU Procesos Alimentarios</option>
+                        <option value="4">TSU Desarrollo de Negocios Área Mercadotenia</option>
+                        <option value="5">TSU Agricultura Sustentable y Protegida</option>
+                        <option value="6">TSU Logística,Área Cadena de Suministros</option>
+                        <option value="7">TSU Operaciones Comerciales Internacionales
+                            ,Área Clasificación Aranceleria y Despacho Aduadero
+                        </option>
+                        <option value="8">TSU Mantenimiento,Área industrial</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="id_maestro"></label>
+                    <select name="id_maestro" id="id_maestro">
+                        <option value="">Selecciona tu maestro</option>
+                        <option value="1">Janet Miguel Martínez</option>
+                        <option value="2">Fernando Vega Guzmán</option>
+                        <option value="3">Christian Nava Hernández</option>
+                        <option value="4">Anallely Bautista Luna</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="id_materia"></label>
+                    <select name="id_materia" id="id_materia">
+                        <option value="">Selecciona la materia</option>
+                        <option value="1">Álgebra</option>
+                        <option value="2">Base de datos</option>
+                        <option value="3">Inglés</option>
+                        <option value="4">Aplicaciones web</option>
+                    </select>
+                </div>
+                <h2>Instrucciones</h2>
+                <p class="justificado">
+                    La presente evaluación tiene un valor total de __ puntos y su fin es calificar la participación de cada uno de los integrantes de tu equipo de trabajo para el desarrollo de tu proyecto integrador. Es importante que tu evaluación sea objetiva e imparcial ya que esto será retroalimentado por el asesor.
+                </p>
+                <br>
+                    <input type="text" name="nombre_compa" placeholder="Nombre del compañero a evaluar" required class="nombre"><br>
+                    <div class="form-group">
+                        <label for="honesto"> Mi compañero fue honesto:</label>
+                        <select name="honesto" id="honesto" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="10">Siempre (10)</option>
+                            <option value="9">La mayoría de las veces (9)</option>
+                            <option value="8">Con alguna dificultad (8)</option>
+                            <option value="7">Con dificultad (7)</option>
+                            <option value="6">Casi nunca (6)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="responsable"> Mi compañero fue responsable:</label>
+                        <select name="responsable" id="responsable" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="10">Siempre (10)</option>
+                            <option value="9">La mayoría de las veces (9)</option>
+                            <option value="8">Con alguna dificultad (8)</option>
+                            <option value="7">Con dificultad (7)</option>
+                            <option value="6">Casi nunca (6)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="leal"> Mi compañero fue leal:</label>
+                        <select name="leal" id="leal" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="10">Siempre (10)</option>
+                            <option value="9">La mayoría de las veces (9)</option>
+                            <option value="8">Con alguna dificultad (8)</option>
+                            <option value="7">Con dificultad (7)</option>
+                            <option value="6">Casi nunca (6)</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="trabajado"> Mi compañero colaboró en trabajo en equipo:</label>
+                        <select name="trabajado" id="trabajado" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="10">Siempre (10)</option>
+                            <option value="9">La mayoría de las veces (9)</option>
+                            <option value="8">Con alguna dificultad (8)</option>
+                            <option value="7">Con dificultad (7)</option>
+                            <option value="6">Casi nunca (6)</option>
+                        </select>
+                    </div>
+
+                        <button type="submit" class="btn">Enviar</button><br><br>
+                       <!---<a href="Evaluacion.html" class="buton">Regresar</a>---->
+                    
+                </div>
+            </form>
+        </div>
+    </center>
+</body>
+</html>

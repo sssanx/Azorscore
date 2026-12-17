@@ -1,0 +1,23 @@
+/* Estilos para el contenedor de la tabla */
+.container {
+    font-family: Arial, sans-serif; /* Aqui define la fuente del texto*/
+    margin: 0 auto; /* Centra el contenedor horizontalmente en la página */
+    text-align: center; /* Alinea el texto dentro del contenedor al centro */
+}
+
+.tabla {
+    width: 100%; /* Establece que la tabla ocupe el 100% del ancho disponible */
+    border-collapse: collapse; /* esto funciona hace que se combinen las celdas en un solo borde*/
+    border: 2px solid #816969; /* Establece un borde sólido de 2px con color #816969 alrededor de la tabla */
+    margin-top: 50px; /* Agrega un margen superior de 20px a la tabla como que se va separado del encabezado */
+}
+
+.tabla th, .tabla td {
+    padding: 10px; /* Añade un espacio interno de 10px dentro de cada celda*/
+    border: 1px solid #000000; /* Establece un borde sólido alrededor de cada celda */
+}
+
+/* Estilos para las celdas de encabezado */
+.tabla th {
+    background-color: #f2f2f2; /* Establece un color de fondo gris claro para las celdas de encabezado */
+}

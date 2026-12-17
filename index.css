@@ -1,0 +1,240 @@
+
+body {
+    font-family:Montserrat BOLD;
+    margin: 0; /* Sin márgenes */
+    padding: 0; /* Sin relleno */
+    background-color: #f4f4f4; /* Color de fondo claro */
+}
+/*rgba(255, 255, 255, 0);*/
+
+/* Estilos para el encabezado */
+header {
+    background-color: white; /* Color de fondo oscuro */
+    color: #020101; /* Color del texto */
+    width: 97.8%; /* Ancho completo */
+    padding: 20px 20px; /* Relleno alrededor del encabezado */
+   /* z-index: 2; /* Asegura que el encabezado esté sobre la imagen y la superposición */
+}
+
+/* Estilos para el contenido del encabezado */
+.encabezado {
+    display: flex; /*flexbox para alinear elementos */
+    justify-content: space-between; /* Separar título y botón */
+    align-items: center; /* Centrar verticalmente */
+    max-width: 87%; /* Ancho máximo*/
+    margin: 0 auto; /* Centrar horizontalmente */
+    padding: 10px 20px; /* Relleno horizontal */
+}
+
+/* Estilo para el título */
+h1 {
+    font-size: 2.3em; /* Tamaño de fuente grande */
+    margin: 0; /* Sin márgenes */
+    letter-spacing: 12px; /* Espaciado entre letras */
+}
+
+
+
+/* Estilos para el botón */
+.btn {
+    width: 15%;
+    background-color: white; /* Color */
+    color:  #070707; /* Color del texto */
+    border: none; /* Sin borde */
+    padding: 15px 25px; /* Relleno interno */
+    border-radius: 5px; /* Bordes redondeados */
+    text-decoration: none; /* Sin subrayado */
+    font-size: 1.1em; /* Tamaño de fuente */
+    transition: background-color 0.3s, transform 0.3s; /* Transición suave */
+    box-shadow: 0 4px 8px  #006975; /* Sombra suave */
+}
+
+/* Efecto hover para el botón */
+.btn:hover {
+    background-color:   #006975;;; /* Cambiar a un azul más oscuro */
+    transform: translateY(-2px); /* Elevar ligeramente el botón */
+}
+
+/*ESTILOS DEL MODAL*/
+
+
+.modal {
+    display: none; /* Oculta la modal*/
+    position: fixed; /* Mantiene la modal en la misma posición */
+    z-index: 2; /* Asegura que la modal esté por encima de otros elementos */
+    left: 0;
+    top: 0;
+    width: 100%; /* Ancho completo */
+    height: 100%; /* Alto completo */
+    overflow: auto; /* Permite desplazarse si el contenido es grande */
+    background-color: rgba(0, 0, 0, 0.5); /* Fondo semitransparente */
+  animation: fadeIn 0.3s ease-out; /* Añade animación de desvanecimiento */
+
+}
+
+
+.modal-contenedor {
+    background-color: #006975;;
+    margin: 15% auto; /* Centra la modal */
+    padding: 20px;
+    border: 1px solid #888;
+    width: 60%; /* Ancho de la modal */
+    transform: translateY(-50px); /* Empieza con la ventana desplazada */
+  /*transition: opacity 0.3s ease-out, transform 0.3s ease-out;*/
+  animation: slideIn 0.3s ease-out forwards; /* Añade animación de entrada */
+}
+
+.cerrar {
+    color: #aaa;
+    float: right;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.cerrar:hover {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+
+/*Estilos del login !!!!*/
+
+
+.h2 {
+ background-color: #006975;
+  padding: 10px;
+  border-radius: 5px;
+  font-size: 20px;
+  text-align: center;
+  color: #fff;
+  width: 570px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    text-align: left;
+    margin-bottom: 8px;
+    color: #555;
+    font-size: 12px;
+}
+
+input{
+    width: 538px;
+    padding: 12px;
+    margin: 6px;/*crea espacios a fuera del elemento*/
+    border: 1px solid #000000;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+
+.container{
+    margin: 125px; /* va creando espacios */
+    padding: 130px;/*aumenta un espacio dentro del elemento*/
+     background-color: #ffffff; /*Color de fondo */
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra sutil para el contenedor */
+    max-width: 80%;
+}
+
+a{
+    color: #006975;
+    text-decoration: none;
+}
+
+.btn1 {
+    background-color:  #ffffff; /* Color de fondo del botón */
+    /*color: #fff; /* Color del texto del botón */
+    border: none; /* Sin borde */
+    padding: 14px 20px; /* Espaciado interno */
+    border-radius: 6px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+    font-size: 16px; /* Tamaño de fuente */ 
+    transition: background-color 0.3s; /* Transición suave para el fondo */
+    width: 585px;
+    border: 0;
+    transition: all .5s ease; /* Aplica una transición suave de 0.5 segundos*/
+} 
+
+button:hover{
+    letter-spacing: 3px; /* Aumenta el espacio entre letras cuando está sobre el botón*/
+    background-color: #006975; /* Cambia el color de fondo del botón al pasar el cursor */
+    color: #ffffff; /* Cambia el color del texto cuando se pasa el cursor */
+    box-shadow: #006975 0px 7px 29px 0px; /* Aplica una sombra de caja en el botón con un color azul oscuro y un desenfoque */
+}
+
+/* Estilos aplicados cuando el botón está en estado activo (presionado) */
+button:active {
+    letter-spacing: 3px; /* Mantiene el espacio entre letras*/
+    background-color: #006975; /* Mantiene el color de fondo del botón*/
+    color: #fff; /* Cambia el color del texto a blanco */
+    box-shadow: #006975 0px 0px 0px 0px; /* Elimina la sombra de caja */
+    transform: translateY(10px); /* Desplaza el botón hacia abajo (10px) para dar un efecto de presionado */
+    transition: 100ms; /* transición rápida de 100 milisegundos a los cambios de propiedades */
+    /*tramision es cuando se animan las propiedades el color , letra,tamaño , ease funcion hace que inicie lento se acelere y 
+    al final se desacelere*/
+}
+
+
+.logo-container {
+    display: flex;
+    justify-content: center; /* Centrar horizontalmente */
+    align-items: center; /* Centrar verticalmente */
+    padding: 10px; /* Área de seguridad de 10 píxeles */
+}
+
+.logo {
+    width: 50%; /* Ancho de la imagen */
+    height: 50%; /* Alto de la imagen */
+}
+
+
+  /*Imagen de fondo*/
+ 
+/* Sección del héroe --se utiliza para agrupar 
+contenido podemos aplicar estilos especificamente al que este dentro del section-->*/
+.hero-section {
+    position: relative;
+    height: 88vh; /* Ocupa toda la altura de la ventana */
+    background-image: url('img/uton.jpg');
+    background-size: cover; /* Asegura que la imagen cubra todo el espacio */
+    background-position: center; /* Centra la imagen */
+    background-repeat: no-repeat; /* Evita que la imagen se repita */
+    display: flex;
+    align-items: center; /* Centra verticalmente */
+    justify-content: center; /* Centra horizontalmente */
+    color: white; /* Color del texto sobre la imagen */
+    text-align: center; /* Centra el texto */
+      
+}
+
+
+/* Estilo del texto */
+h2 {
+    position: relative; /* Asegura que el texto esté encima del overlay */
+    z-index: 2; /* Asegura que el texto esté encima del overlay */
+    color: white; /* Color del texto */
+    font-size: 2rem; /* Tamaño de fuente (ajusta según sea necesario) */
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Sombra para mejorar la legibilidad */
+}
+
+/* Capa de overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.3); /* Capa de color negro semitransparente */
+    z-index: 1; /* Asegura que el overlay esté encima de la imagen */
+}
+
+/*CONTENEDOR DEBAJO DE LA IMAGEN*/
+

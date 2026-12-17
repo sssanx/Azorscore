@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Evaluaciones</title>
+    <link rel="stylesheet" href="ver1.css">
+</head>
+<body>
+    <div class="container">
+
+    <h2>Autoevaluación</h2>
+
+    <form method="GET">
+            <label for="programa_educativo_id"></label>
+            <select name="programa_educativo_id" id="programa_educativo_id">
+                <option value="">--Programa educativo--</option>
+                <option value="2">Tecnologia de la Informacio Area Desarollo de Software</option>
+                <option value="1">T Sistemas Automotriz</option>
+                <option value="3">T Procesos Alimentarios</option>
+                        <option value="4">Desarrollo de Negocios Área Mercadotenia</option>
+                        <option value="5"> Agricultura Sustentable y Protegida</option>
+                        <option value="6"> Logística,Área Cadena de Suministros</option>
+                        <option value="7"> Operaciones Comerciales Internacionales
+                            ,Área Clasificación Aranceleria y Despacho Aduadero
+                        </option>
+                        <option value="8"> Mantenimiento,Área industrial</option>
+            </select><br><br>
+            
+            <div class="form-group">
+                <label for="id_maestro"></label>
+                <select name="id_maestro" id="id_maestro">
+                    <option value="">Selecciona tu maestro</option>
+                    <option value="1">Januel Martínez</option>
+                    <option value="2">Fnando Vega Guzmán</option>
+                    <option value="3">hristian va Hernández</option>
+                    <option value="4">Alely utista Luna</option>
+                </select>
+            </div><br>
+
+            
+            <div class="form-group">
+                <label for="id_materia"></label>
+                <select name="id_materia" id="id_materia">
+                    <option value="">--Seleccione una materia--</option>
+                    <option value="1">Álgebra</option>
+                    <option value="2">Base de datos</option>
+                    <option value="3">Inglés</option>
+                    <option value="4">Aplicaciones web</option>
+                    <option value="none">.</option>
+                </select>
+            </div><br>
+
+            <div class="fondo">
+        <input type="text" name="buscar_nom" id="buscar_nom" placeholder="Buscar">
+            </div><br>
+
+
+
+            <button type="submit" class="btn">Filtrar</button>
+    </form>
+
+    <table>
+            <tr>
+                <th>Nombre del Alumno</th><br>
+                <th>Fecha de Envío</th>
+                <th>Promedio Autoevaluacion</th>
+                <th>programa educativo</th>
+                        </tr>
+
+            <?php
+            include("base_conn.php");
+            // este nos va a servir para recibir datos atraves de una URL() ,cuando
+            //se envia desde el formulario y se envia como parametro( )URL--->GET
+
+            //?? : este es un operador que verifica si una variable esta definida
+            $buscar_nom = $_GET['buscar_nom'] ?? ''; //esta variable busca el valor que queramos encontrar atraves del metodo get y 
+            //se busca en la consulta como get recibi pero tambien envia datos al servidor entonces vamos a buscar esa nombre en base 
+            //ala base de datos, si no se escribe nada lo pone como un valor predeterminado
+            $materia = $_GET['id_materia'] ?? ''; // de igual manera para materia selecciona una materia y con el metodo get almacena 
+            //lo que el usuario selecciono y lo envia ala consulta
+            //$carrera = $_GET['carrera'] ?? ''; 
+
+            $id_maestro =$_GET['id_maestro'] ??'';
+
+            $carrera=$_GET['programa_educativo_id'] ??'';
+
+        // sql: nombre....promedio_total , estamos indicado que queremos acceder a esos datos por medio 
+        //de la consulta  donde esta autoevaluacion
+        $sql = "SELECT nombre, fecha, promedio_total,programa_educativo_id FROM autoevaluacion WHERE id_materia LIKE '%$materia%' AND nombre 
+        LIKE '%$buscar_nom%' AND id_maestro LIKE '%$id_maestro%' AND programa_educativo_id LIKE '%$carrera%'";
+ //id_materia LIKE '%$materia%': aqui filtramos los resultados donde id_materia conincida con materia , id_materia es en la base de datos
+ //  like se utiliza para buscar una conlumna especifica en la base , junto con % representa como caracteres en en esta caso %materia
+ //entonces junto con LIKE esta buscamos un valor igual en la base para poder filtrarlo o mostrar los resultados buscados
+
+           $result = $conn->query($sql);
+
+           // Verificamos si la consulta fue correct
+    if ($result === false) {
+     echo "Error en la consulta: " . $conn->error; // M
+    } else {
+
+            //while->es un bucle que se repite mientras haya 
+            //filas para procesar el conjunto de resultados.
+            //if nos ayuda a verificar si hay filas en el resultado
+                if ($result->num_rows > 0) {
+                    while($row = $result->fetch_assoc()) {//el fecth accede a los datos de cada fila
+                        //y los almacena los datos. 
+                        echo "<tr>";
+                        echo "<td>" .$row["nombre"] . "</td>";//<td> es para contenido con tr->fila
+                        echo "<td>" .$row["fecha"] . "</td>";
+                        echo "<td>" .$row["promedio_total"] . "</td>";
+                        echo "<td>" .$row["programa_educativo_id"] . "</td>";
+                         echo "</tr>";
+                    }
+                } else {
+                    echo "<tr><td>No se encontraron evaluaciones</td></tr>";
+                }
+            }
+            
+            $conn->close();
+            ?>
+        </table>
+        
+        <a href="auto.php?">Descargar PDF</a>
+
+
+</body>
+
+</html>
+
+<?php
+require('pdf/fpdf.php');//incluir la biblioteca FPDF , podemos crear y manipular el pdf
+// es una clase de PHP que permite generar archivos PDF utilizando solo PHP
+
+$pdf = new FPDF();//creamos una instancia=podemos utilizar los metodos de la libreria FPDF como crear, agregar celdas
+$pdf->AddPage();//agrega una nueva pagina del pdf , podemos utilizar muchas veces $pdf por que es como un contenedor
+$pdf->Image('logout.png', 20, 12, 180);// Agregar el logo en la posición 1(x)h-, 2(y)v/ con un ancho de (3)33 mm 
+$pdf->SetFont('Arial', 'B', 10);// establece la fuente que se utiliza para el texto del PDF.
+$pdf->Ln(30);//Salto de línea para separar el encabezado de la tabla
+
+include("base_conn.php");
+
+
+$sql = "SELECT nombre, fecha, promedio_total FROM autoevaluacion";
+//
+$result = $conn->query($sql);
+
+$pdf->Cell(70,10, 'Autoevaluaciones UTO', 0,2,'C');
+// Encabezados de la tabla
+$pdf->Cell(70, 10, 'Nombre del Alumno', 1, 0, 'C');//el cell es un método de la clase FPDF
+// para agregar una celda al documento PDF.,70 de ancho y de alto 10cm
+$pdf->Cell(70, 10, 'Fecha de Envio', 1, 0, 'C');// c =alinea el txt o como que lo centra en las celdas
+//1 = el borde alrededor de la celda., en 0= es un salto de linea
+$pdf->Cell(50, 10, 'Promedio', 1, 1, 'C');
+
+// Datos de la tabla
+if ($result->num_rows > 0) {
+    while ($row = $result->fetch_assoc()) {// aqui el array va acceder con un clave-valor , va a interactuar con 
+        //la base de datos y podra arrojar el valor en este nombre = pol , aqui la clave por ejem. nombre y el valor 
+        //que esta en la base valor=pol y eso lo va a imprimir en una celda.
+        $pdf->SetFont('Arial', '', 10);//aqui es la fuente del texto y tamaño
+        $pdf->Cell(70, 10, $row["nombre"], 1, 0, 'C');
+        $pdf->Cell(70, 10, $row["fecha"], 1, 0, 'C');
+        $pdf->Cell(50, 10, $row["promedio_total"], 1, 1, 'C');
+    }
+} else {
+    $pdf->Cell(190, 10, 'No se encontraron evaluaciones', 1, 1, 'C');
+}
+
+// Salida del PDF
+$pdf->Output('D', 'autoevaluaciones.pdf');
+
+$conn->close();
+?>

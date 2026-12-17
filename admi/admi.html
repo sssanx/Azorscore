@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel de Administrador</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+       
+        body {
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 16px;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+        }
+
+        /*contenedor*/
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /*encabezado */
+        header {
+            background-color: #006975; 
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-weight: 500;
+        }
+
+
+        /* Estilos de la cuadrícula */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+        }
+
+
+        /* Estilos de las tarjetas */
+        .card {
+            background-color: white;
+            border: 1px solid #dee2e6;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            text-decoration: none;
+            color: #343a40;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .card:hover {
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        .card i {
+            font-size: 48px;
+            color: #006975;
+            margin-bottom: 10px;
+        }
+
+        .card h2 {
+            font-size: 24px;
+            font-weight: 500;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            font-size: 16px;
+            color: #6c757d;
+        }
+
+        /* Estilos del pie de página */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #6c757d;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Panel de Administrador</h1>
+        </header>
+
+
+        <div class="grid">
+            <a href="ver.php" class="card">
+                <i class="fas fa-chart-line"></i>
+                <h2>Autoevaluaciones</h2>
+                <p>autoevaluaciones de los usuarios.</p>
+            </a>
+
+            <a href="coevaluacion.php" class="card">
+                <i class="fas fa-users"></i>
+                <h2>Coevaluaciones</h2>
+                <p>coevaluaciones realizadas entre usuarios.</p>
+            </a>
+
+            <a href="arrojar_usuarios.php" class="card">
+                <i class="fas fa-user-friends"></i>
+                <h2>Usuarios Registrados</h2>
+                <p>Lista de usuarios que se han registrado.</p>
+            </a>
+
+            <a href="regristro_usuario_1.sql" class="card">
+                <i class="fas fa-database"></i>
+                <h2>Descargar Base de Datos</h2>
+                <p>Puedes descargar la base de datos en formato TXT.</p>
+            </a>
+        </div>
+
+        <footer>
+            <p>&copy; 2024 Panel de Administrador.</p>
+        </footer>
+    </div>
+</body>
+</html>

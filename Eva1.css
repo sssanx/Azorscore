@@ -1,0 +1,74 @@
+/* Estilos para el cuerpo de la página */
+body {
+  /*background-image: url("img4.jpg");
+    background-repeat: no-repeat;/*pa que no se repita la imagen
+    background-size: 195%;tamaño de imagen en este caso cover todo el fondo
+    background-position: center;la posicion de la imagen*/
+
+   font-family: 'Times New Roman', Times, serif;
+   color: white;/*Color de letra*/
+   background-color:  #006975;;/*el color de fondo en la parte de atras que es el color de la pagina*/
+   margin: 10;/*establece los márgenes de todos los lados (arriba, abajo, izquierda y derecha) del elemento a 10 píxeles*/
+   padding: 190px;/*Crear un espacio vacio lo use como para centrar mi cuadro que es de color gris*/
+}
+
+.container {
+  width: 80%;/* es el ancho que tiene */
+  max-width: 800px;/* este es el maximo en el ancho pa que no se expanda mucho*/
+  background-color: #ffffff;/* este seria el color de fondo en la parte de enfrete*/
+  padding: 120px;/*como que crea un espacion dentro del contenedor  */
+  border-radius: 10px;/*es como un radio para las esquinas se haran como rendodeadas*/
+}
+
+/*este va hacer como un espacio vacio como que los separa visualmente*/
+.form-group {
+  margin-bottom: 20px; 
+}
+
+input, select {/*esto seri para los campos de entrada*/
+  width: 100%;/*este seria el ancho en la caja de texto*/
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 20px;/*radio del borde redodea los borde la caja de texto*/
+  font-size: 16px;/*Tamaño de la letra*/
+  font-family: inherit;/*la fuente*/
+}
+
+h2 {/*este es el encabezado*/
+  background-color:  #006975;;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+p {/*este es el parrafo*/
+  line-height: 1.5;/*texto con interlineado y lo demas es para margen y centrar el parrfo*/
+  margin-top: 10px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.btn {
+  background-color:  #006975; /* Color de fondo del botón */
+  color: #fff; /* Color del texto del botón */
+  border: none; /* Sin borde */
+  padding: 14px 20px; /* Espaciado interno */
+  border-radius: 6px; /* Bordes redondeados */
+  cursor: pointer; /* Cambia el cursor al pasar el mouse */
+  font-size: 16px; /* Tamaño de fuente */
+  width:100%; /* Ancho completo */
+  transition: background-color 0.3s; /* Transición suave para el fondo */
+}
+
+/* Estilos para el label */
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #666;
+}
+
+
+.btn:hover{
+  background-color: grey;
+}

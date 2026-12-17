@@ -1,0 +1,35 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    text-align: center;
+}
+
+h1 {
+    background-color: #006671;
+    color: #fff;
+    padding: 30px;
+    margin: 0; /* Elimina el margen por defecto */
+}
+
+ul {/*lista desordenada*/
+    list-style-type: none;/* Elimina los puntos de la lista desordenada */
+    display: flex;/*se alinean horizontalmente (por defecto) y pueden crecer 
+    o reducirse según el espacio disponible y las propiedades de flexbox.*/
+    justify-content: space-between; /* Espacio igual entre los elementos */
+}
+
+li {
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: #333;
+    padding: 15px 40px;
+    border-radius: 10px;
+    background-color: #fff;
+}
+
+a:hover {
+    background-color: #6482c7;
+}

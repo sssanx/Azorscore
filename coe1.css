@@ -1,0 +1,73 @@
+body{
+    font-family: 'Times New Roman', Times, serif;/*es la fuente de la letra*/
+    color: #413d3d;/*color de letra*/
+    background-color:  #006975;/*color de fondo*/
+    margin: 10;/**/
+    padding: 190px;/*crea un espacio de relleno y 190px es donde tendra un tamaño fijo*/
+}
+ 
+.container {
+    width: 80%;
+    max-width: 800px;
+    background-color: #ffffff;
+    padding: 120px;/*crea un relleno*/
+    border-radius: 10px;/*este como que le da bordes alos lados para redondo*/
+}
+
+
+input, select {
+    width: 100%;/*ancho de las cajas de txt*/
+    padding: 10px;/*crea un relleno*/
+    border: 1px solid #a29898;/*borde de las cajas de txt*/
+    border-radius: 20px;/*borde para hacer redondo la caja de txt*/
+    font-size: 16px;/*tamaño de letra*/
+    font-family: inherit;
+}
+
+.justificado{
+    text-align: justify;/*texto justificado*/
+}
+
+.header h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    
+}
+
+
+.btn {
+    background-color:  #006975; /* Color de fondo del botón */
+    color: #fff; /* Color del texto del botón */
+    border: none; /* Sin borde */
+    padding: 14px 20px; /* Espaciado interno */
+    border-radius: 6px; /* Bordes redondeados */
+    cursor: pointer; /* Cambia el cursor al pasar el mouse */
+    font-size: 16px; /* Tamaño de fuente */
+    width:100%; /* Ancho completo */
+    transition: background-color 0.3s; /* Transición suave para el fondo */
+  }
+  
+
+.parrafo{
+    line-height: 1.6;
+    margin-bottom: 20px;
+
+
+}
+
+.form-group {
+    margin-bottom: 20px; 
+  }
+  
+  h2{
+    background-color: #006975;
+    color: white;
+  padding: 10px;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.nombre{
+    width: 97%;
+}

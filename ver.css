@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;/*fuente del texto*/
+    background-color: #f0f0f0;/*color de fondo claro*/
+}
+
+.container {
+    max-width: 800px;/*ancho máximo del contenedor a 800 píxeles*/
+    margin: 20px auto;/*margen superior e inferior de 20 píxeles,
+     y centra el contenedor horizontalmente.*/
+    padding: 20px;/*pone un espacio de 20 píxeles alrededor del contenido.*/
+    background-color: #ffffff;
+   
+}
+
+h2 {
+    background-color: #006671;
+    color: #fff;
+    padding: 10px 20px;/*Añade un relleno de 10 píxeles en la parte superior 
+    e inferior y 20 píxeles a los lados del encabezado*/
+}
+
+table {
+    width: 100%;/*ocupe todo el ancho disponible de su contenedor.*/
+    
+    margin-top: 20px;/*Añade un margen superior de 20 píxeles para separar la tabla*/
+}
+
+th, td {
+    padding: 8px;/*Añade un espacio interno de 8 píxeles a cada celda en la tabla*/
+    text-align: left;/*Alinea el texto en las celdas a la izquierda.*/
+}
+
+table th {
+    background-color: #f2f2f2;/*color para las cabezeras de la tabla*/
+
+}
+
+table tr:hover {
+    background-color: #e0e0e0;/*cambia de color cuando el usuario pasa el cursos sobre ella*/
+}
