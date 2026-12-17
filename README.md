@@ -2,50 +2,47 @@
 
 **Mi primer proyecto de desarrollo web.**
 
-AZORSCORE es un sistema web académico desarrollado para la gestión y evaluación académica en el ámbito universitario.
+AZORSCORE es un sistema web académico desarrollado como proyecto universitario para gestionar información y procesos de evaluación dentro de un entorno educativo.
 
-El proyecto permite organizar información de usuarios, docentes, materias y programas educativos, así como realizar diferentes procesos de evaluación.
+El sistema permite trabajar con usuarios, programas educativos, autoevaluaciones y coevaluaciones, además de generar reportes en formato PDF.
 
 ## Funcionalidades
 
-- Registro de usuarios.
-- Inicio de sesión.
-- Acceso de administrador.
-- Gestión de información académica.
+- Registro e inicio de sesión de usuarios.
+- Acceso para administradores.
+- Gestión de usuarios.
+- Selección de procesos de evaluación.
 - Autoevaluación.
-- Coevaluación.
-- Evaluación docente.
-- Consulta de evaluaciones y resultados.
+- Coevaluación entre estudiantes.
+- Cálculo de promedios.
+- Consulta de resultados.
+- Generación de reportes PDF.
 
 ## Tecnologías utilizadas
 
-- **PHP 8.0.30:** lógica del servidor.
-- **MySQL:** gestión de la base de datos.
-- **HTML5:** estructura de las páginas.
-- **CSS3:** diseño y estilos.
-- **JavaScript:** interactividad.
-- **XAMPP:** entorno de desarrollo local.
-- **phpMyAdmin:** administración de la base de datos.
+- PHP 8.0.30
+- MySQL / MariaDB
+- HTML5
+- CSS3
+- JavaScript
+- XAMPP
+- phpMyAdmin
+- FPDF para la generación de documentos PDF.
 
-## Instalación y ejecución
+## Instalación local
 
 1. Instalar XAMPP.
-2. Copiar la carpeta `new` dentro de `htdocs`.
-3. Iniciar Apache y MySQL desde el panel de XAMPP.
-4. Abrir phpMyAdmin.
-5. Crear una base de datos llamada `regristro_usuario`.
-6. Importar el archivo SQL incluido en el proyecto.
-7. Comprobar la configuración de conexión en `base_conn.php`.
-8. Abrir el proyecto desde el navegador:
-
-   `http://localhost/new/`
+2. Copiar la carpeta del proyecto dentro de `htdocs`.
+3. Iniciar Apache y MySQL.
+4. Crear una base de datos llamada `regristro_usuario`.
+5. Importar `regristro_usuario.sql` desde phpMyAdmin.
+6. Verificar la configuración de conexión en `base_conn.php`.
+7. Abrir `http://localhost/new/` en el navegador.
 
 ## Sobre el proyecto
 
-AZORSCORE representa mis primeros pasos en el desarrollo de aplicaciones web. Durante su desarrollo trabajé con formularios, programación del lado del servidor, conexión a bases de datos y organización de funcionalidades mediante PHP y MySQL.
+AZORSCORE representa mis primeros pasos en el desarrollo web. Durante su elaboración trabajé con PHP, bases de datos MySQL, formularios, consultas SQL, estilos CSS y JavaScript.
 
-Este repositorio conserva el proyecto como fue desarrollado originalmente y representa una parte importante de mi aprendizaje en programación.
-
----
+Este repositorio conserva una versión de mi proyecto original y representa una etapa importante de mi aprendizaje en programación.
 
 **Proyecto académico personal.**
